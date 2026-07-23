@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกี่ยวกับสาขา | คอมพิวเตอร์ธุรกิจ MSU</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Kanit',sans-serif; }
+        body { background:linear-gradient(135deg,#eef7ff,#ffffff,#e8f3ff); color:#333; }
+        
+        header {
+            background:#0056b3; color:#fff; padding:18px 8%;
+            display:flex; justify-content:space-between; align-items:center;
+            box-shadow:0 3px 12px rgba(0,0,0,.15);
+        }
+        .logo { font-size:28px; font-weight:700; }
+        .logo a { color:white; text-decoration:none; }
+        nav a { color:white; text-decoration:none; margin-left:25px; transition:.3s; font-weight:500; }
+        nav a:hover, nav a.active { color:#ffd43b; }
+
+        .container { max-width:1100px; margin:50px auto; padding:0 20px; }
+        .page-title { text-align:center; color:#0056b3; font-size:36px; margin-bottom:10px; }
+        .subtitle { text-align:center; color:#666; margin-bottom:40px; font-size:18px; }
+
+        .content-box { background:white; padding:40px; border-radius:15px; box-shadow:0 8px 20px rgba(0,0,0,.08); margin-bottom:30px; }
+        .content-box h3 { color:#0056b3; font-size:24px; margin-bottom:15px; border-bottom:3px solid #0056b3; display:inline-block; padding-bottom:5px; }
+        .content-box p { color:#555; line-height:1.8; font-size:16px; margin-bottom:15px; }
+
+        .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+        .job-list { list-style:none; }
+        .job-list li { padding:10px 0; border-bottom:1px solid #eee; display:flex; align-items:center; gap:10px; font-size:16px; color:#444; }
+        .job-list li::before { content:"✔"; color:#0056b3; font-weight:bold; }
+
+        footer { background:#003366; color:white; text-align:center; padding:18px; margin-top:50px; }
+        
+        @media(max-width:768px){
+            .grid-2 { grid-template-columns:1fr; }
+            nav { display:none; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo"><a href="index.html">BC | MSU</a></div>
+    <nav>
+        <a href="index.html">หน้าแรก</a>
+        <a href="about.html" class="active">เกี่ยวกับสาขา</a>
+        <a href="activities.html" class="active">กิจกรรมสาขา</a>
+        <a href="index.html#contact">ติดต่อ</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1 class="page-title">เกี่ยวกับสาขาวิชา</h1>
+    <p class="subtitle">มุ่งมั่นสร้างนักเทคโนโลยีสารสนเทศทางธุรกิจมืออาชีพสู่สังคมดิจิทัล</p>
+
+    <div class="content-box">
+        <h3>ประวัติความเป็นมา</h3>
+        <p>
+            สาขาวิชาคอมพิวเตอร์ธุรกิจ คณะการบัญชีและการจัดการ มหาวิทยาลัยมหาสารคาม 
+            ได้รับการพัฒนาหลักสูตรให้ทันสมัยอย่างต่อเนื่อง เพื่อตอบสนองต่อการเปลี่ยนแปลงของเทคโนโลยีและตลาดแรงงาน 
+            มุ่งเน้นให้นิสิตมีความเชี่ยวชาญทั้งในด้าน **วิชาการคอมพิวเตอร์** และ **ทักษะการบริหารจัดการธุรกิจ**
+        </p>
+    </div>
+
+    <div class="grid-2">
+        <div class="content-box">
+            <h3>สิ่งที่คุณจะได้เรียนรู้</h3>
+            <p>• การเขียนโปรแกรมและการพัฒนาเว็บแอปพลิเคชัน</p>
+            <p>• การบริหารจัดการระบบฐานข้อมูล (Database)</p>
+            <p>• การวิเคราะห์ข้อมูลทางธุรกิจ (Business Data Analytics)</p>
+            <p>• การตลาดดิจิทัลและการทำธุรกิจพาณิชย์อิเล็กทรอนิกส์ (E-Commerce)</p>
+        </div>
+
+        <div class="content-box">
+            <h3>อาชีพที่รองรับในอนาคต</h3>
+            <ul class="job-list">
+                <li>นักพัฒนาเว็บไซต์และแอปพลิเคชัน (Web/App Developer)</li>
+                <li>นักวิเคราะห์ระบบงาน (System Analyst)</li>
+                <li>นักวิเคราะห์ข้อมูลธุรกิจ (Data Analyst)</li>
+                <li>ผู้ดูแลระบบฐานข้อมูล (Database Administrator)</li>
+                <li>ผู้ประกอบการธุรกิจดิจิทัล (Digital Entrepreneur)</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2026 Business Computer <br>
+    Mahasarakham University <br>
+</footer>
+
+</body>
+</html>
