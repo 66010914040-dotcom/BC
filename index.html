@@ -206,7 +206,6 @@
             text-align: center;
         }
 
-        /* ตกแต่งรูปภาพ img1.png แสดงผลแบบปกติ */
         .hero-image-wrapper img {
             width: 100%;
             max-width: 380px;
@@ -322,6 +321,63 @@
 
         .credit-card.total .credit-num span {
             color: #CBD5E1;
+        }
+
+        /* --- Featured Courses Sub-section --- */
+        .featured-courses-wrapper {
+            max-width: 1100px;
+            margin: 50px auto 0 auto;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .course-card-box {
+            background: var(--bg-light);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 24px;
+        }
+
+        .course-card-box h3 {
+            font-size: 18px;
+            color: var(--primary-navy);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+
+        .course-list {
+            list-style: none;
+        }
+
+        .course-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px dashed var(--border-color);
+            font-size: 14px;
+        }
+
+        .course-item:last-child {
+            border-bottom: none;
+        }
+
+        .course-code {
+            font-size: 12px;
+            background: #E2E8F0;
+            color: var(--text-muted);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 500;
         }
 
         /* Highlights */
@@ -629,7 +685,6 @@
 
 <header>
     <a href="index.html" class="logo-group">
-        <!-- ปรับเปลี่ยนตราคณะเป็น img1.jpg -->
         <img src="img1.jpg" alt="MBS Logo" class="mbs-header-logo">
         <div class="logo-text">
             Business Computer
@@ -663,7 +718,6 @@
         </div>
     </div>
     <div class="hero-image-wrapper">
-        <!-- แสดงภาพ img1.png ในตำแหน่งเดิมแบบปกติ -->
         <img src="img1.png" alt="Business Computer BCMSU">
     </div>
 </section>
@@ -692,6 +746,7 @@
         <p class="section-sub">จำนวนหน่วยกิตรวมตลอดหลักสูตร 130 หน่วยกิต</p>
     </div>
 
+    <!-- สรุปหน่วยกิต -->
     <div class="credits-container">
         <div class="credit-card">
             <h3>หมวดวิชาศึกษาทั่วไป</h3>
@@ -708,6 +763,94 @@
         <div class="credit-card total">
             <h3>หน่วยกิตรวมตลอดหลักสูตร</h3>
             <div class="credit-num">130 <span>หน่วยกิต</span></div>
+        </div>
+    </div>
+
+    <!-- ส่วนที่เพิ่มใหม่: แนะนำรายวิชาเด่นแบบย่อ (Featured Courses) -->
+    <div class="featured-courses-wrapper">
+        <div class="courses-grid">
+            
+            <!-- หมวด Software & Web Development -->
+            <div class="course-card-box">
+                <h3>💻 การพัฒนาระบบ & แอปพลิเคชัน</h3>
+                <ul class="course-list">
+                    <li class="course-item">
+                        <span>การเขียนโปรแกรมคอมพิวเตอร์</span>
+                        <span class="course-code">0904102</span>
+                    </li>
+                    <li class="course-item">
+                        <span>การเขียนโปรแกรมบนเว็บ</span>
+                        <span class="course-code">0904303</span>
+                    </li>
+                    <li class="course-item">
+                        <span>การพัฒนาแอปพลิเคชันมือถือ</span>
+                        <span class="course-code">0904416</span>
+                    </li>
+                    <li class="course-item">
+                        <span>การวิเคราะห์และออกแบบระบบ</span>
+                        <span class="course-code">0904204</span>
+                    </li>
+                    <li class="course-item">
+                        <span>โครงงานคอมพิวเตอร์ธุรกิจ</span>
+                        <span class="course-code">0904407</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- หมวด Data & Infrastructure -->
+            <div class="course-card-box">
+                <h3>📊 ข้อมูล & โครงสร้างระบบ</h3>
+                <ul class="course-list">
+                    <li class="course-item">
+                        <span>โครงสร้างข้อมูลและอัลกอริทึม</span>
+                        <span class="course-code">0904103</span>
+                    </li>
+                    <li class="course-item">
+                        <span>ระบบฐานข้อมูล</span>
+                        <span class="course-code">0904203</span>
+                    </li>
+                    <li class="course-item">
+                        <span>วิทยาการข้อมูลเชิงธุรกิจ</span>
+                        <span class="course-code">0904305</span>
+                    </li>
+                    <li class="course-item">
+                        <span>เครือข่ายและความมั่นคงของระบบ</span>
+                        <span class="course-code">0904301</span>
+                    </li>
+                    <li class="course-item">
+                        <span>เทคโนโลยีคอมพิวเตอร์ & OS</span>
+                        <span class="course-code">0904202</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- หมวด Business & Management -->
+            <div class="course-card-box">
+                <h3>🚀 การบริหารธุรกิจ & เทคโนโลยี</h3>
+                <ul class="course-list">
+                    <li class="course-item">
+                        <span>การประยุกต์ใช้เทคโนโลยีดิจิทัลในธุรกิจ</span>
+                        <span class="course-code">0900103</span>
+                    </li>
+                    <li class="course-item">
+                        <span>หลักการตลาดสมัยใหม่</span>
+                        <span class="course-code">0900102</span>
+                    </li>
+                    <li class="course-item">
+                        <span>การวิเคราะห์ข้อมูลเชิงธุรกิจ</span>
+                        <span class="course-code">0900204</span>
+                    </li>
+                    <li class="course-item">
+                        <span>ความเป็นผู้ประกอบการธุรกิจใหม่</span>
+                        <span class="course-code">0900304</span>
+                    </li>
+                    <li class="course-item">
+                        <span>การจัดการเชิงกลยุทธ์</span>
+                        <span class="course-code">0900401</span>
+                    </li>
+                </ul>
+            </div>
+
         </div>
     </div>
 </section>
